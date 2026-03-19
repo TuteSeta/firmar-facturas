@@ -38,16 +38,14 @@ pip install pymupdf numpy opencv-python Pillow
 
 ---
 
-## 💻 ¿Cómo se usa?
+## �💻 ¿Cómo se usa?
 
 ### 1. Ejecución con Interfaz Gráfica (La forma más sencilla)
-En la consola ejecutar:
-```bash
-python gui_firmas.py
-```
-**(O ejecutar el .exe resultante si ya ha sido construido).**
+No es necesario tener Python instalado ni usar la consola ya que el programa ya está empaquetado.
 
-1.  **Seleccionar Firma**: Elige el archivo de la firma (Preferentemente `.png` con fondo transparente).
+### Pasos a seguir:
+1. Dirígete a la carpeta dist/ y haz doble clic sobre el archivo .exe.
+2. **Seleccionar Firma**: Elige el archivo de la firma (Preferentemente `.png` con fondo transparente).
 2.  **Carpeta de Entrada**: Señala la carpeta madre desde dónde se buscarán todos los PDFs que deban ser procesados.
 3.  **Carpeta de Salida**: Designa el destino de los nuevos PDFs.
 4.  Clica en **Iniciar**. Visualiza en el cuadro gris todos los logs que arroja el proceso al ubicar el texto y confirmar la impresión virtual.

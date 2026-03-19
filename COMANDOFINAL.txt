@@ -1,0 +1,1 @@
+python firmar_pdf_debajo_linea.py --firma firma.png --input facturas --output firmadas --auto-scan --force-cell-insertion --cell-line-pt 0.2 --cell-min-len-pt 5 --pad-obs 10 --min-stroke-pt 1.2 --max-ink-ratio 0.015 --white-thresh 235 --white-ratio 0.96 --step-px 10 --width-mm 40 --fallback-keyword "descripcion" --fallback-offset-mm 10 --fallback-force
